@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Gerson 👋
 
-<!--
-**gersonrivera27/gersonrivera27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems & Network Engineer based in Ireland, building production security and observability infrastructure. Moving into SOC Analyst / Security Engineering roles.
 
-Here are some ideas to get you started:
+### What I'm working on
+- 🔭 **StackPOS** — multi-tenant restaurant POS running in production (Blazor + FastAPI + PostgreSQL + RabbitMQ + Docker)
+- 🛡️ **Honeypot observability lab** — internet-exposed Cowrie on Raspberry Pi 5 with a full Grafana + Loki stack and MITRE ATT&CK-mapped attack telemetry
+- 📚 Currently preparing CompTIA Security+ (SY0-701) and starting MSc Cybersecurity at CCT College Dublin in Sep 2026
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use
+`Python` `C# / .NET 8` `FastAPI` `Blazor` `PostgreSQL` `Docker` `Grafana` `Loki` `pfSense` `Security Onion` `Wireshark` `Linux`
+
+### Background
+BSc Systems & Network Engineering (UGB, El Salvador, 2025) — completed remotely from Ireland while working full shifts. BSc Computer Science at Dorset College Dublin (advanced entry). Now building the portfolio that proves it.
+
+📫 gersonrivera02@icloud.com · Drogheda, Ireland
